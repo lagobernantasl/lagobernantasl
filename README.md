@@ -1,5 +1,7 @@
 <div align="center">
 
+![La Gobernanta Logo](https://raw.githubusercontent.com/lagobernantasl/web_La_gobernanta/master/assets/images/Logo_LA_GOBERNANTA.png)
+
 # 🏆 La Gobernanta
 
 ### Premium Concierge Service — Costa Blanca
